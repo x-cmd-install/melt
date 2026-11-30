@@ -35,7 +35,7 @@ x install melt
 
 ## 流行度
 
-- **Star**: 733 · **Fork**: 22 · **开放 issue**: 8 · **贡献者**: 16
+- **Star**: 734 · **Fork**: 22 · **开放 issue**: 8 · **贡献者**: 16
 
 ## 累计统计
 
@@ -45,12 +45,12 @@ x install melt
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-09-30 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-08-31 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-02 | 0 | 1 | 1 | 0 | 0 | 1 |
-| 360d | 2025-12-04 | 0 | 6 | 2 | 0 | 0 | 7 |
-| last720d | 2024-12-09 | 0 | 43 | 3 | 0 | 1 | 44 |
+| 30d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-03 | 0 | 1 | 1 | 0 | 0 | 1 |
+| 360d | 2025-12-05 | 0 | 6 | 2 | 0 | 0 | 6 |
+| last720d | 2024-12-10 | 0 | 43 | 3 | 0 | 1 | 44 |
 
 ## Release 资产
 
@@ -125,6 +125,15 @@ x install melt
 | [melt_0.6.2_x86.apk](https://github.com/charmbracelet/melt/releases/download/v0.6.2/melt_0.6.2_x86.apk) | 3.2 MiB | `other` |
 | [melt_0.6.2_x86_64.apk](https://github.com/charmbracelet/melt/releases/download/v0.6.2/melt_0.6.2_x86_64.apk) | 3.4 MiB | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/melt) 上共有 **11** 个发行版报告此项目。**8** 个 ✅ 已是最新上游版本，**1** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `0.6.2` | ✅ latest |
+| Nix unstable | `0.6.2` | ✅ latest |
+
 ## 改进这些数据
 
 melt 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `melt` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -134,4 +143,4 @@ melt 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261129.yml` · 2026-11-29T07:32:25Z._
+_数据快照: `data/card/261130.yml` · 2026-11-30T08:46:28Z._
