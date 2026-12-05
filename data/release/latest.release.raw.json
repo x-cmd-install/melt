@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 6400,
       "digest": null,
-      "download_count": 171,
+      "download_count": 172,
       "created_at": "2024-08-15T18:43:02Z",
       "updated_at": "2024-08-15T18:43:02Z",
       "browser_download_url": "https://github.com/charmbracelet/melt/releases/download/v0.6.2/checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 3200,
       "digest": null,
-      "download_count": 44,
+      "download_count": 45,
       "created_at": "2024-08-15T18:43:03Z",
       "updated_at": "2024-08-15T18:43:03Z",
       "browser_download_url": "https://github.com/charmbracelet/melt/releases/download/v0.6.2/checksums.txt.pem"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 96,
       "digest": null,
-      "download_count": 40,
+      "download_count": 41,
       "created_at": "2024-08-15T18:43:02Z",
       "updated_at": "2024-08-15T18:43:03Z",
       "browser_download_url": "https://github.com/charmbracelet/melt/releases/download/v0.6.2/checksums.txt.sig"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 3339303,
       "digest": null,
-      "download_count": 29,
+      "download_count": 30,
       "created_at": "2024-08-15T18:42:59Z",
       "updated_at": "2024-08-15T18:42:59Z",
       "browser_download_url": "https://github.com/charmbracelet/melt/releases/download/v0.6.2/melt-0.6.2-1.aarch64.rpm"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 3426272,
       "digest": null,
-      "download_count": 33,
+      "download_count": 34,
       "created_at": "2024-08-15T18:42:58Z",
       "updated_at": "2024-08-15T18:42:58Z",
       "browser_download_url": "https://github.com/charmbracelet/melt/releases/download/v0.6.2/melt_0.6.2_amd64.deb"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 3263916,
       "digest": null,
-      "download_count": 21,
+      "download_count": 22,
       "created_at": "2024-08-15T18:42:58Z",
       "updated_at": "2024-08-15T18:42:59Z",
       "browser_download_url": "https://github.com/charmbracelet/melt/releases/download/v0.6.2/melt_0.6.2_armhf6.deb"
@@ -1219,7 +1219,7 @@
       "state": "uploaded",
       "size": 3234056,
       "digest": null,
-      "download_count": 95,
+      "download_count": 99,
       "created_at": "2024-08-15T18:42:56Z",
       "updated_at": "2024-08-15T18:42:56Z",
       "browser_download_url": "https://github.com/charmbracelet/melt/releases/download/v0.6.2/melt_0.6.2_Linux_arm64.tar.gz"
@@ -1507,7 +1507,7 @@
       "state": "uploaded",
       "size": 3420615,
       "digest": null,
-      "download_count": 2617,
+      "download_count": 2624,
       "created_at": "2024-08-15T18:42:55Z",
       "updated_at": "2024-08-15T18:42:56Z",
       "browser_download_url": "https://github.com/charmbracelet/melt/releases/download/v0.6.2/melt_0.6.2_Linux_x86_64.tar.gz"
@@ -2299,7 +2299,7 @@
       "state": "uploaded",
       "size": 3393018,
       "digest": null,
-      "download_count": 1574,
+      "download_count": 1578,
       "created_at": "2024-08-15T18:42:55Z",
       "updated_at": "2024-08-15T18:42:55Z",
       "browser_download_url": "https://github.com/charmbracelet/melt/releases/download/v0.6.2/melt_0.6.2_Windows_i386.zip"
@@ -2371,7 +2371,7 @@
       "state": "uploaded",
       "size": 3511593,
       "digest": null,
-      "download_count": 1872,
+      "download_count": 1880,
       "created_at": "2024-08-15T18:42:55Z",
       "updated_at": "2024-08-15T18:42:55Z",
       "browser_download_url": "https://github.com/charmbracelet/melt/releases/download/v0.6.2/melt_0.6.2_Windows_x86_64.zip"
