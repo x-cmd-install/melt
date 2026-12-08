@@ -35,7 +35,7 @@ Total: **620** lines of code across **7** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 735 · **Forks**: 22 · **Open issues**: 8 · **Contributors**: 16
+- **Stars**: 736 · **Forks**: 22 · **Open issues**: 8 · **Contributors**: 16
 
 ## Totals (cumulative)
 
@@ -45,12 +45,12 @@ Total: **620** lines of code across **7** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-07 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-07 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-09 | 0 | 1 | 1 | 0 | 0 | 1 |
-| 360d | 2025-12-11 | 0 | 5 | 2 | 0 | 0 | 5 |
-| last720d | 2024-12-16 | 0 | 42 | 3 | 0 | 1 | 43 |
+| 30d | 2026-11-08 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-09 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-09 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-11 | 0 | 1 | 1 | 0 | 0 | 1 |
+| 360d | 2025-12-13 | 0 | 5 | 2 | 0 | 0 | 5 |
+| last720d | 2024-12-18 | 0 | 42 | 3 | 0 | 1 | 43 |
 
 ## Release assets
 
@@ -134,4 +134,4 @@ Install metadata for melt lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:43:37Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:50:51Z._
