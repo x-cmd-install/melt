@@ -7,7 +7,7 @@
   status: newest
   summary: Backup and restore SSH private keys using memorizable seed phrases
   maintainers:
-    - lmartinez-mirror@aur
+    - lmartinez-dev@aur
   licenses:
     - MIT
 - repo: aur
@@ -93,6 +93,17 @@
   licenses:
     - MIT
 - repo: nix_stable_26_05
+  srcname: melt
+  visiblename: melt
+  version: 0.6.2
+  origversion: null
+  status: newest
+  summary: Backup and restore Ed25519 SSH keys with seed words
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
   srcname: melt
   visiblename: melt
   version: 0.6.2
