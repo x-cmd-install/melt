@@ -35,7 +35,7 @@ Total: **620** lines of code across **7** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 736 · **Forks**: 22 · **Open issues**: 8 · **Contributors**: 16
+- **Stars**: 737 · **Forks**: 22 · **Open issues**: 8 · **Contributors**: 16
 
 ## Totals (cumulative)
 
@@ -45,12 +45,12 @@ Total: **620** lines of code across **7** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-15 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-15 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-17 | 0 | 1 | 1 | 0 | 0 | 1 |
-| 360d | 2025-12-19 | 0 | 4 | 2 | 0 | 0 | 5 |
-| last720d | 2024-12-24 | 0 | 42 | 3 | 0 | 1 | 43 |
+| 30d | 2026-11-15 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-16 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-16 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-18 | 0 | 1 | 1 | 0 | 0 | 1 |
+| 360d | 2025-12-20 | 0 | 4 | 2 | 0 | 0 | 5 |
+| last720d | 2024-12-25 | 0 | 42 | 3 | 0 | 1 | 43 |
 
 ## Release assets
 
@@ -125,15 +125,6 @@ Total: **620** lines of code across **7** files in the top 5 languages.
 | [melt_0.6.2_x86.apk](https://github.com/charmbracelet/melt/releases/download/v0.6.2/melt_0.6.2_x86.apk) | 3.2 MiB | `other` |
 | [melt_0.6.2_x86_64.apk](https://github.com/charmbracelet/melt/releases/download/v0.6.2/melt_0.6.2_x86_64.apk) | 3.4 MiB | `other` |
 
-## Distribution status
-
-Reported by **12** distros on [repology.org](https://repology.org/project/melt). **9** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.6.2` | ✅ latest |
-| Nix unstable | `0.6.2` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for melt lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `melt` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -143,4 +134,4 @@ Install metadata for melt lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:11:35Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:32:04Z._
